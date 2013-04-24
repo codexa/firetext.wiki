@@ -2,6 +2,22 @@ ODML or Open Document Markup Language is a new language based on HTML.
 
 More about content coming soon!
 
+## A sample ODML Document:
+````html
+<!DOCTYPE odml>
+<odml>
+  <info>
+    <title>Sample ODML Document</title>
+    <author>Joshua Smith</author>
+    <publisher>Myself</publisher>
+    <date>4/22/13</date>
+  </info>
+  <content>
+    ...Some HTML Content...
+  </content>
+</odml>
+````
+
 ## Special ODML Tags:
 * ````<info>```` - Like the ````<head>```` tag in HTML; encloses the info tags.
 * ````<title>```` - The title of the document.
