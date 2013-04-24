@@ -2,7 +2,7 @@ ODML or Open Document Markup Language is a new language based on HTML.
 
 More about content coming soon!
 
-## A sample ODML Document:
+## A Sample ODML Document:
 ````html
 <!DOCTYPE odml>
 <odml>
