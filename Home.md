@@ -1,3 +1,3 @@
-Welcome to the FireText wiki!
+Welcome to the Firetext wiki!
 
-Check out our ODML documentation [here](https://github.com/Joshua-S/FireText/wiki/ODML).
+Check out our ODML documentation [here](https://github.com/Codexa/Firetext/wiki/ODML).
