@@ -22,3 +22,5 @@
 [TBD: Disable autosave](#)  
 [TBD: Always edit with Zen mode](#)  
 [TBD: Load the last open file on startup](#)  
+
+Is this article helpful?  You can share it with http://bit.ly/11ccxSN.
