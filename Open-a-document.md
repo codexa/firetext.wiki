@@ -14,4 +14,4 @@
 ![Screenshot](https://dl.dropboxusercontent.com/sh/9s2o238n4ijce62/n4ExKe58wB/graphics/open-document/open-document-4.png?token_hash=AAHCO_G1HE8AG1VdnXwK-RqQy5PJDAqi9n5ebZievfXQYQ)   
 4. Tap it.  
 
-<br><br>Was this article helpful?  Share it with .
+<br><br>Was this article helpful?  Share it with http://bit.ly/11Z0gfS.
