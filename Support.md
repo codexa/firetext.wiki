@@ -4,7 +4,7 @@
 ***
 
 ## File actions
-[TBD: Create a document](#)  
+[Create a document](https://github.com/Codexa/Firetext/wiki/Create-a-document)  
 [TBD: Open an existing document](#)  
 [TBD: Delete documents](#)  
 
@@ -23,4 +23,4 @@
 [TBD: Always edit with Zen mode](#)  
 [TBD: Load the last open file on startup](#)  
 
-Is this article helpful?  You can share it with http://bit.ly/11ccxSN.
+<br><br>Was this article helpful?  You can share it with http://bit.ly/11ccxSN.
