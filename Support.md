@@ -1,0 +1,23 @@
+***
+**At Codexa, we strive to make our software as easy and intuitive as possible without sacrificing vital functions that our users count on.  Even so, sometimes as humans we just need help.  This wiki explains how to use Firetext, and unlock its professional productivity power!**
+***
+
+## File actions
+[TBD: Create a document](#)  
+[TBD: Open an existing document](#)  
+[TBD: Delete documents](#)  
+
+## Editing
+[TBD: Save your work](#)  
+[TBD: Format text](#)  
+[TBD: Insert a list](#)  
+[TBD: View the source of a HTML file](#)  
+[TBD: Start Zen mode](#)  
+
+## Cloud
+[TBD: Connect with Dropbox](#)  
+
+## Advanced
+[TBD: Disable autosave](#)  
+[TBD: Always edit with Zen mode](#)  
+[TBD: Load the last open file on startup](#)  
