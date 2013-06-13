@@ -5,7 +5,7 @@
 ![Screenshot](https://dl.dropboxusercontent.com/sh/9s2o238n4ijce62/UiPe0bP6sx/graphics/open-document/open-document-1.png?token_hash=AAHCO_G1HE8AG1VdnXwK-RqQy5PJDAqi9n5ebZievfXQYQ)  
 2. Tap it.  
 
-## Using the Open Dialog
+## From the Sidebar
 1. Open the sidebar.  
 ![Screenshot](https://dl.dropboxusercontent.com/sh/9s2o238n4ijce62/X505HBqzHb/graphics/open-document/open-document-2.png?token_hash=AAHCO_G1HE8AG1VdnXwK-RqQy5PJDAqi9n5ebZievfXQYQ)  
 2. Tap on the "Open document" item.  
