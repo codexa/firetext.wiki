@@ -8,7 +8,7 @@ Saving a document in Firetext.
 In just one simple press
 Here's How:
 1. Click the save icon.  
-![Screenshot](https://photos-2.dropbox.com/t/0/AADhsroEabKsbMWFApJ9xXPoSWr3YGtyrFp4cseV7elInA/12/167024625/png/2048x1536/3/1371157200/0/2/Saving.PNG/QDKVR4yaKG4uQOH7Ffk_LNCX5vRZSP7u2ZH4KtY9Zho)
+![Screenshot](http://dl.dropboxusercontent.com/s/nuqo9m09ywgb1eg/Saving.PNG)
 
 ### Autosave
 
