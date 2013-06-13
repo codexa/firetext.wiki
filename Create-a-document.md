@@ -1,4 +1,6 @@
-Firetext makes it easy to create a document.  
+***
+Firetext makes it easy to create a new document.
+*** 
   
 ### Here's How:  
 1. Click the compose icon.  
