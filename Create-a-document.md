@@ -14,4 +14,4 @@ Firetext makes it easy to create a document.
   * Edit your new document!  
 ![Screenshot](https://dl.dropboxusercontent.com/sh/9xe7r07k1lz1r3y/Qgfyv2IIOD/create-document/create-document-8.png?token_hash=AAHDxARmhLohvT0IlpczLEK1eK0KjBJ1AQl8HvrvH4D4PQ)  
 
-Was this article helpful?  You can share it with .
+Was this article helpful?  You can share it with http://bit.ly/ZMcKLv.
