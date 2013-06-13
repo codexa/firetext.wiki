@@ -5,7 +5,7 @@
 
 ## File actions
 [Create a document](https://github.com/Codexa/Firetext/wiki/Create-a-document)  
-[TBD: Open an existing document](#)  
+[TBD: Open a document](#)  
 [TBD: Delete a document](#)  
 
 ## Editing
