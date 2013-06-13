@@ -9,7 +9,7 @@
 [TBD: Delete a document](#)  
 
 ## Editing
-[Manual and Autosave](https://github.com/Codexa/Firetext/wiki/Manual-and-Autosave)  
+[Save your work](https://github.com/Codexa/Firetext/wiki/Save-your-work)  
 [TBD: Format text](#)  
 [TBD: Insert a list](#)  
 [TBD: View the source of a HTML file](#)  
