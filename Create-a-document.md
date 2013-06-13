@@ -1,3 +1,5 @@
+[Back to support](https://github.com/Codexa/Firetext/wiki/Support)
+
 ***
 Firetext makes it easy to create a new document.
 *** 
