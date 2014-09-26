@@ -47,3 +47,18 @@ Callback syntax: `function(error){}`.  `error` is `null` in the case of success,
 Enumerates files from a storage.  Syntax: `io.files.enumerate(storageid,directory,callback,deep)`, where `storageid` is the unique identifier of the storage that will be enumerated, `directory` is the starting point of the enumeration, `callback` is a required function that is called on completion, and `deep` is an optional Boolean parameter that can be set to `true` to include the contents of child directories in the enumeration (false by default).
 
 Callback syntax: `function(error,files){}`.  `error` is `null` in the case of success, or the error code in case of a failure.  `files` is an array of [file objects](https://developer.mozilla.org/docs/Web/API/File), representing the result of the operation.
+
+####`io.files.read()`
+Gets a file object.  Syntax: `io.files.read(storageid,filepath,callback)`, where `storageid` is the unique identifier of the storage that contains the files, `filepath` is the location of the file in that storage, and `callback` is a required function that is called on completion.
+
+Callback syntax: `function(error,file){}`.  `error` is `null` in the case of success, or the error code in case of a failure.  `file` is a [file object](https://developer.mozilla.org/docs/Web/API/File), representing the result of the operation.
+
+####`io.files.remove()`
+Removes a file.  Syntax: `io.files.remove(storageid,filepath,callback)`, where `storageid` is the unique identifier of the storage that contains the files, `filepath` is the location of the file in that storage, and `callback` is an optional function that is called on completion.
+
+Callback syntax: `function(error){}`.  `error` is `null` in the case of success, or the error code in case of a failure.
+
+####`io.files.write()`
+Writes to a file.  Syntax: `io.files.write(storageid,filepath,blob,callback)`, where `storageid` is the unique identifier of the storage that contains the files, `filepath` is the location of the file in that storage, `blob` is a [blob object](https://developer.mozilla.org/docs/Web/API/Blob) containing the new contents of the file, and `callback` is an optional function that is called on completion.
+
+Callback syntax: `function(error){}`.  `error` is `null` in the case of success, or the error code in case of a failure.
