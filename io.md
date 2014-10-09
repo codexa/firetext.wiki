@@ -39,7 +39,7 @@ Container for storage methods.
 ***
 
 ####`io.storages.add()`
-Adds a storage.  Syntax: `io.systems.add(systemid,callback)`, where `systemid` is the unique identifier of the system that is responsible for the storage, and `callback` is a required function, called on completion.
+Adds a storage.  Syntax: `io.storages.add(systemid,name,callback)`, where `systemid` is the unique identifier of the system that is responsible for the storage, `name` is the display name of the storage, and `callback` is a required function, called on completion.
 
 Callback syntax: `function(error,storageid){}`.  `error` is `null` in the case of success, or the error code in case of a failure. `storageid` is the storage's unique id.
 
