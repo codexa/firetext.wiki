@@ -22,14 +22,16 @@ Container for system methods.
 ***
 
 ####`io.systems.add()`
-Adds a storage system.  Syntax: `io.systems.add(system, callback)` where `system` is an object containing a storage system's public API (see requirements), and `callback` is a required function, called on completion.
+Adds a storage system.  Syntax: `io.systems.add(system,callback,systemid)` where `system` is an object containing a storage system's public API (see requirements), `callback` is a required function, called on completion, and `systemid` is an optional string containing the desired id for the system.
+
+`systemid` is important because it enables systems to be "remembered" over multiple sessions.
 
 Callback syntax: `function(error,systemid){}`. `error` is `null` in the case of success, or the error code in case of a failure. `systemid` is the storage system's unique id.
 
 ***
 
 ####`io.systems.remove()`
-Removes a storage system.  Syntax: `io.systems.remove(systemid, callback)`, where `systemid` is the unique identifier of the storage system (assigned when the system was added), and `callback` is an optional function that will be called upon completion.
+Removes a storage system.  Syntax: `io.systems.remove(systemid,callback)`, where `systemid` is the unique identifier of the storage system (assigned when the system was added), and `callback` is an optional function that will be called upon completion.
 
 ***
 
@@ -39,7 +41,9 @@ Container for storage methods.
 ***
 
 ####`io.storages.add()`
-Adds a storage.  Syntax: `io.storages.add(systemid,name,callback)`, where `systemid` is the unique identifier of the system that is responsible for the storage, `name` is the display name of the storage, and `callback` is a required function, called on completion.
+Adds a storage.  Syntax: `io.storages.add(systemid,name,callback,storageid)`, where `systemid` is the unique identifier of the system that is responsible for the storage, `name` is the display name of the storage, `callback` is a required function, called on completion, and `storageid` is an optional string containing the desired id for the storage.
+
+`storageid` is important because it enables storages to be "remembered" over multiple sessions.
 
 Callback syntax: `function(error,storageid){}`.  `error` is `null` in the case of success, or the error code in case of a failure. `storageid` is the storage's unique id.
 
