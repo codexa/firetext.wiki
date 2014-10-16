@@ -1,4 +1,4 @@
-Would you like to drive the future of document editing on Firefox OS? Get started by following a few easy steps!
+Would you like to drive the future of document editing on Firefox OS? Get coding by following a few easy steps!
 
 # Before you begin
 ## Get your own repo
