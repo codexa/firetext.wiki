@@ -33,6 +33,8 @@ Suggested software for running a web server locally:
 ## Find an issue
 We have many features to be implemented, and bugs to be fixed. A complete list is available on our [GitHub issues](https://github.com/codexa/firetext/issues).
 
+You can also find important issues at our [Issue Labels](https://github.com/codexa/firetext/wiki/Issue-Labels) page.
+
 ## Fix an issue
 Once you have decided on an issue to fix, create a new branch, such as `issue-1`, in your local repo:
 <br>`$ git branch <BRANCHNAME>`
