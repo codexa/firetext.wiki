@@ -1,3 +1,5 @@
+**IMPORTANT: This page is not being maintained anymore, and the proposal is obsolete.**
+
 ODML or Open Document Markup Language is a new language based on HTML.
 
 More about content coming soon!
