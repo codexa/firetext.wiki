@@ -1,6 +1,6 @@
 Looking for an issue to fix? We have compiled several lists that may be of interest.
 
-*Note:* To learn how to hack Firetext, please check out our [Get Coding](https://github.com/codexa/firetext/wiki/Get-Coding) article.
+**Note:** To learn how to hack Firetext, please check out our [Get Coding](https://github.com/codexa/firetext/wiki/Get-Coding) article.
 
 # Future features
 <table>
