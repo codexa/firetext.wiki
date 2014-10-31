@@ -43,6 +43,8 @@ Once you have decided on an issue to fix, create a new branch, such as `issue-1`
 
 You are now ready to hack. Good luck!
 
+**Note:** As always, if you need assistance, please tag [@joshua-s](https://github.com/joshua-s) in a comment. 
+
 ## Submit your changes
 Your code is ready for the limelight. It is time to merge it back into the base repository.
 
