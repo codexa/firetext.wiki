@@ -1,1 +1,0 @@
-TBD list and explanation of important issue labels, such as `first-fix`.
