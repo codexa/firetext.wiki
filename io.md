@@ -1,4 +1,4 @@
-**This is a WIP. Please help us refine this specification in [Issue 190](https://github.com/codexa/firetext/issues/190).**
+**Note:** This is a WIP. Please help us refine this specification in [Issue 190](https://github.com/codexa/firetext/issues/190).
 
 # IO.js Public API
 ####`io`
