@@ -19,8 +19,8 @@ If you have a Firefox OS device, you can push Firetext to it by using the Firefo
 
 This is the best option because there are some APIs that one cannot use without a device.
 
-### Using the Simulator
-Mozilla has provided a simulator for testing open web apps on the Firefox OS platform. Details can be found [here](https://developer.mozilla.org/docs/Tools/Firefox_OS_Simulator).
+### Using the WebIDE
+Mozilla has provided an Integrated Development Environment in Firefox, allowing developers to test open web apps on the Firefox OS platform. Details can be found [here](https://developer.mozilla.org/docs/Tools/WebIDE).
 
 ### Using Firefox Nightly
 You can test Firetext in Firefox Nightly (available [here](https://nightly.mozilla.org/)). Currently, Firetext must be run from a server (so that it has an origin).
