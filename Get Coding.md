@@ -15,12 +15,12 @@ With this set up, you can fetch new commits from the base repository by running:
 
 ## Set up a development environment
 ### Using a Device _(recommended)_
-If you have a Firefox OS device, you can push Firetext to it by using the Firefox WebIDE. Mozilla has detailed instructions for how to do this on [their wiki page](https://developer.mozilla.org/docs/Tools/WebIDE).
+If you have a Firefox OS device, you can push Firetext to it by using the Firefox WebIDE. Mozilla has detailed instructions for how to do this on [their wiki page](https://developer.mozilla.org/docs/Tools/WebIDE#Connecting_a_Firefox_OS_device).
 
 This is the best option because there are some APIs that one cannot use without a device.
 
 ### Using a Simulator
-Mozilla has provided an Integrated Development Environment in Firefox, allowing developers to test open web apps on the Firefox OS platform. Details can be found [here](https://developer.mozilla.org/docs/Tools/WebIDE).
+Mozilla has provided a simulator for the Firefox OS platform. Details can be found [here](https://developer.mozilla.org/docs/Tools/WebIDE#Adding_a_Simulator).
 
 **Note:** Mozilla currently has [a bug](https://bugzilla.mozilla.org/show_bug.cgi?id=996619) that prevents DeviceStorage from working properly on a Simulator ([issue #177](https://github.com/codexa/firetext/issues/177)). To bypass this issue, you can follow the following steps:
 - Navigate to ````about:support```` in Firefox.
