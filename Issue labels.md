@@ -2,7 +2,7 @@ Looking for an issue to fix? We have compiled several lists that may be of inter
 
 **Note:** To learn how to hack Firetext, please check out our [Get Coding](https://github.com/codexa/firetext/wiki/Get-Coding) article.
 
-# Future features
+# Issue labels
 <table>
 <tr>
 <td><b>Name</b></td>
