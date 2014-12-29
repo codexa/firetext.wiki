@@ -5,7 +5,11 @@ Would you like to drive the future of document editing on Firefox OS? Get coding
 It's time to make your own working mirror of the Firetext repository. To do this, click [Fork](https://github.com/codexa/firetext/fork).
 
 After forking the repository, clone it to your local machine by running the following in a terminal/command line:
-<br>`$ git clone https://github.com/<YOUR-USERNAME>/firetext`
+<br>`$ git clone --recursive https://github.com/<YOUR-USERNAME>/firetext`
+<br>`$ cd firetext`
+
+If you forgot the `--recursive` flag above, run:
+<br>`$ git submodule update --init --recursive`
 
 Finally, add create a new remote that points to the base repository by running:
 <br>`$ git remote add base https://github.com/codexa/firetext.git`
