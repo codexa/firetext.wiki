@@ -26,12 +26,6 @@ This is the best option because there are some APIs that one cannot use without 
 ### Using a Simulator
 Mozilla has provided a simulator for the Firefox OS platform. Details can be found [here](https://developer.mozilla.org/docs/Tools/WebIDE#Adding_a_Simulator).
 
-**Note:** Mozilla currently has [a bug](https://bugzilla.mozilla.org/show_bug.cgi?id=996619) that prevents DeviceStorage from working properly on a Simulator ([issue #177](https://github.com/codexa/firetext/issues/177)). To bypass this issue, you can follow the following steps:
-- Navigate to ````about:support```` in Firefox.
-- In the **Application Basics** section, click the button next to **Profile Folder**.
-- A file browser window will appear. Navigate to ````extensions/fxos_{version}_simulator@mozilla.org/profile````.
-- Create a ````fake-sdcard```` directory, and place a text file into it. 
-
 ### Using Firefox Nightly
 You can test Firetext in Firefox Nightly (available [here](https://nightly.mozilla.org/)). Currently, Firetext must be run from a server (so that it has an origin).
 
